@@ -1,0 +1,22 @@
+Folio | Student Information System UI & UX Design in Figma | UX-COL-002
+
+How can a college team check one student’s records without losing their place? This three-minute walkthrough shows Folio, a responsive prototype for the Data Alcott Systems UI/UX internship. Follow a student search, create a sample admission, correct attendance, check a transcript and retrieve a receipt.
+
+00:00 Introduction and design system
+00:12 Dashboard and quick actions
+00:30 Student directory and profile
+01:06 Enrollment
+01:24 Attendance
+01:42 Grades and academic history
+02:06 Fees and receipts
+02:24 Document verification
+02:36 Tablet and mobile layouts
+
+Task https://www.freeinternships.in/ui-ux-internship/ui-ux-free-internship-student-records-ux-col-002.php
+Figma https://www.figma.com/design/A4FI5udFDJEJoPV4Yd9NCz
+Prototype https://www.figma.com/proto/A4FI5udFDJEJoPV4Yd9NCz/Folio?node-id=1-2&starting-point-node-id=1%3A2
+GitHub https://github.com/yogeshthakur260007-cloud/Folio-Student-Information-System
+
+Yogesh Thakur | UX-COL-002
+Fictional data. AI-assisted design and original AI-generated instrumental audio.
+#Figma #UIUXDesign #StudentInformationSystem
